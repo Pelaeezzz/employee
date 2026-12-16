@@ -45,7 +45,7 @@ export function RoleSalario({ role }: { role: Role }) {
         <CardContent className="px-5">
           <p className="text-sm font-medium text-foreground">Nota</p>
           <p className="mt-2 text-sm text-muted-foreground">
-            Estos valores son de referencia (mock). El cálculo real dependerá de la configuración del negocio y los registros del backend.
+            Estos valores son de referencia. El cálculo real dependerá de los registros del backend.
           </p>
         </CardContent>
       </Card>

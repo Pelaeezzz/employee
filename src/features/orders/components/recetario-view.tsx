@@ -161,7 +161,7 @@ export function RecetarioView({ contextLabel = "Cocina" }: { contextLabel?: stri
             </div>
 
             <p className="text-xs text-muted-foreground">
-              Receta ilustrativa (mock). No corresponde necesariamente a la receta oficial del negocio.
+              Receta ilustrativa
             </p>
           </CardContent>
         </Card>
