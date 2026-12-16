@@ -1,10 +1,8 @@
-import type { User } from "@/types/user";
+﻿import type { User } from "@/types/user";
 import { ROLE_CONFIG, getNavItems } from "@/config/roles";
 import { SidebarNav } from "@/components/layout/sidebar-nav";
 import { MobileNav } from "@/components/layout/mobile-nav";
-import { logoutAction } from "@/features/auth/actions";
-import { Button } from "@/components/ui/button";
-import { LogOut } from "lucide-react";
+import { LogoutButton } from "@/components/layout/logout-button";
 import { ThemeToggle } from "@/components/shared/theme-toggle";
 
 export function AppShell({
@@ -51,12 +49,7 @@ export function AppShell({
                 <p className="truncate text-xs text-muted-foreground">{user.email}</p>
               </div>
             </div>
-            <form action={logoutAction}>
-              <Button variant="outline" className="w-full justify-start gap-2" type="submit">
-                <LogOut className="size-4" />
-                Cerrar sesión
-              </Button>
-            </form>
+            <LogoutButton variant="full" />
           </div>
         </aside>
 
@@ -82,11 +75,7 @@ export function AppShell({
                 <div className="hidden size-9 shrink-0 items-center justify-center rounded-full bg-secondary text-sm font-semibold text-secondary-foreground sm:flex">
                   {initials}
                 </div>
-                <form action={logoutAction} className="md:hidden">
-                  <Button variant="ghost" size="icon" type="submit" aria-label="Cerrar sesión">
-                    <LogOut className="size-4" />
-                  </Button>
-                </form>
+                <div className="md:hidden"><LogoutButton variant="icon" /></div>
               </div>
             </div>
 
@@ -99,3 +88,5 @@ export function AppShell({
     </div>
   );
 }
+
+
